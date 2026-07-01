@@ -1129,7 +1129,7 @@ local AimKey = Enum.UserInputType.MouseButton2
 local aiming = false
 local originalAutoRotate = true
 
-local NoAimbotPlayer = { "famas9090", "swee0527"
+local NoAimbotPlayer = { "famas9090", "Swee0527"
 	-- "PlayerName",
 }
 
