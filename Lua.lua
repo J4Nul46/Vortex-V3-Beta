@@ -74,159 +74,164 @@ G2L["a"] = Instance.new("UICorner", G2L["9"]);
 G2L["a"]["CornerRadius"] = UDim.new(0, 100);
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button
-G2L["b"] = Instance.new("TextButton", G2L["9"]);
-G2L["b"]["TextWrapped"] = true;
-G2L["b"]["BorderSizePixel"] = 0;
-G2L["b"]["TextSize"] = 14;
-G2L["b"]["TextScaled"] = true;
-G2L["b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["b"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["b"]["Size"] = UDim2.new(0.30303, 0, 0.8, 0);
-G2L["b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["b"]["Text"] = [[]];
-G2L["b"]["Name"] = [[Button]];
-G2L["b"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.UIAspectRatioConstraint
+G2L["b"] = Instance.new("UIAspectRatioConstraint", G2L["9"]);
+G2L["b"]["AspectRatio"] = 2.64;
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button.UICorner
-G2L["c"] = Instance.new("UICorner", G2L["b"]);
-G2L["c"]["CornerRadius"] = UDim.new(0, 100);
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Click
+G2L["c"] = Instance.new("TextButton", G2L["9"]);
+G2L["c"]["TextWrapped"] = true;
+G2L["c"]["BorderSizePixel"] = 0;
+G2L["c"]["TextSize"] = 14;
+G2L["c"]["TextScaled"] = true;
+G2L["c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["c"]["ZIndex"] = 2;
+G2L["c"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["c"]["BackgroundTransparency"] = 1;
+G2L["c"]["Size"] = UDim2.new(0.91381, 0, 0.9, 0);
+G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["Text"] = [[]];
+G2L["c"]["Name"] = [[Click]];
+G2L["c"]["Position"] = UDim2.new(0.5, 0, 0.55, 0);
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button.UIAspectRatioConstraint
-G2L["d"] = Instance.new("UIAspectRatioConstraint", G2L["b"]);
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Click.UICorner
+G2L["d"] = Instance.new("UICorner", G2L["c"]);
+G2L["d"]["CornerRadius"] = UDim.new(0, 100);
 
 
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button.UITextSizeConstraint
-G2L["e"] = Instance.new("UITextSizeConstraint", G2L["b"]);
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Click.UITextSizeConstraint
+G2L["e"] = Instance.new("UITextSizeConstraint", G2L["c"]);
 G2L["e"]["MaxTextSize"] = 14;
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.UIAspectRatioConstraint
-G2L["f"] = Instance.new("UIAspectRatioConstraint", G2L["9"]);
-G2L["f"]["AspectRatio"] = 2.64;
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button
+G2L["f"] = Instance.new("Frame", G2L["9"]);
+G2L["f"]["BorderSizePixel"] = 0;
+G2L["f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["f"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["f"]["Size"] = UDim2.new(0.303, 0, 0.8, 0);
+G2L["f"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
+G2L["f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["f"]["Name"] = [[Button]];
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button.UIAspectRatioConstraint
+G2L["10"] = Instance.new("UIAspectRatioConstraint", G2L["f"]);
+
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Fly.Switch.Button.UICorner
+G2L["11"] = Instance.new("UICorner", G2L["f"]);
+
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Fly.TextLabel
-G2L["10"] = Instance.new("TextLabel", G2L["8"]);
-G2L["10"]["TextWrapped"] = true;
-G2L["10"]["BorderSizePixel"] = 0;
-G2L["10"]["TextSize"] = 25;
-G2L["10"]["TextScaled"] = true;
-G2L["10"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["10"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["10"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["10"]["BackgroundTransparency"] = 1;
-G2L["10"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
-G2L["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["10"]["Text"] = [[Fly]];
-G2L["10"]["Position"] = UDim2.new(0, 0, 0.10649, 0);
+G2L["12"] = Instance.new("TextLabel", G2L["8"]);
+G2L["12"]["TextWrapped"] = true;
+G2L["12"]["BorderSizePixel"] = 0;
+G2L["12"]["TextSize"] = 25;
+G2L["12"]["TextScaled"] = true;
+G2L["12"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["12"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["12"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["12"]["BackgroundTransparency"] = 1;
+G2L["12"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
+G2L["12"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["12"]["Text"] = [[Fly]];
+G2L["12"]["Position"] = UDim2.new(0, 0, 0.10649, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Fly.TextLabel.UIAspectRatioConstraint
-G2L["11"] = Instance.new("UIAspectRatioConstraint", G2L["10"]);
-G2L["11"]["AspectRatio"] = 3.73913;
+G2L["13"] = Instance.new("UIAspectRatioConstraint", G2L["12"]);
+G2L["13"]["AspectRatio"] = 3.73913;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Fly.TextLabel.UITextSizeConstraint
-G2L["12"] = Instance.new("UITextSizeConstraint", G2L["10"]);
-G2L["12"]["MaxTextSize"] = 25;
+G2L["14"] = Instance.new("UITextSizeConstraint", G2L["12"]);
+G2L["14"]["MaxTextSize"] = 25;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Speed
-G2L["13"] = Instance.new("Folder", G2L["7"]);
-G2L["13"]["Name"] = [[Speed]];
+G2L["15"] = Instance.new("Folder", G2L["7"]);
+G2L["15"]["Name"] = [[Speed]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch
-G2L["14"] = Instance.new("Frame", G2L["13"]);
-G2L["14"]["BorderSizePixel"] = 0;
-G2L["14"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
-G2L["14"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
-G2L["14"]["Position"] = UDim2.new(0.53086, 0, 0.20892, 0);
-G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["14"]["Name"] = [[Switch]];
+G2L["16"] = Instance.new("Frame", G2L["15"]);
+G2L["16"]["BorderSizePixel"] = 0;
+G2L["16"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
+G2L["16"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
+G2L["16"]["Position"] = UDim2.new(0.53086, 0, 0.20892, 0);
+G2L["16"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["16"]["Name"] = [[Switch]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.UICorner
-G2L["15"] = Instance.new("UICorner", G2L["14"]);
-G2L["15"]["CornerRadius"] = UDim.new(0, 100);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button
-G2L["16"] = Instance.new("TextButton", G2L["14"]);
-G2L["16"]["TextWrapped"] = true;
-G2L["16"]["BorderSizePixel"] = 0;
-G2L["16"]["TextSize"] = 14;
-G2L["16"]["TextScaled"] = true;
-G2L["16"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["16"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["16"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["16"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["16"]["Size"] = UDim2.new(0.30303, 0, 0.8, 0);
-G2L["16"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["16"]["Text"] = [[]];
-G2L["16"]["Name"] = [[Button]];
-G2L["16"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button.UICorner
 G2L["17"] = Instance.new("UICorner", G2L["16"]);
 G2L["17"]["CornerRadius"] = UDim.new(0, 100);
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button.UIAspectRatioConstraint
-G2L["18"] = Instance.new("UIAspectRatioConstraint", G2L["16"]);
-
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button.UITextSizeConstraint
-G2L["19"] = Instance.new("UITextSizeConstraint", G2L["16"]);
-G2L["19"]["MaxTextSize"] = 14;
-
-
 -- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.UIAspectRatioConstraint
-G2L["1a"] = Instance.new("UIAspectRatioConstraint", G2L["14"]);
-G2L["1a"]["AspectRatio"] = 2.64;
+G2L["18"] = Instance.new("UIAspectRatioConstraint", G2L["16"]);
+G2L["18"]["AspectRatio"] = 2.64;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Click
+G2L["19"] = Instance.new("TextButton", G2L["16"]);
+G2L["19"]["TextWrapped"] = true;
+G2L["19"]["BorderSizePixel"] = 0;
+G2L["19"]["TextSize"] = 14;
+G2L["19"]["TextScaled"] = true;
+G2L["19"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["19"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["19"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["19"]["ZIndex"] = 2;
+G2L["19"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["19"]["BackgroundTransparency"] = 1;
+G2L["19"]["Size"] = UDim2.new(0.91381, 0, 0.9, 0);
+G2L["19"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["19"]["Text"] = [[]];
+G2L["19"]["Name"] = [[Click]];
+G2L["19"]["Position"] = UDim2.new(0.5, 0, 0.55, 0);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Click.UICorner
+G2L["1a"] = Instance.new("UICorner", G2L["19"]);
+G2L["1a"]["CornerRadius"] = UDim.new(0, 100);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Click.UITextSizeConstraint
+G2L["1b"] = Instance.new("UITextSizeConstraint", G2L["19"]);
+G2L["1b"]["MaxTextSize"] = 14;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button
+G2L["1c"] = Instance.new("Frame", G2L["16"]);
+G2L["1c"]["BorderSizePixel"] = 0;
+G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1c"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["1c"]["Size"] = UDim2.new(0.303, 0, 0.8, 0);
+G2L["1c"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
+G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["Name"] = [[Button]];
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button.UIAspectRatioConstraint
+G2L["1d"] = Instance.new("UIAspectRatioConstraint", G2L["1c"]);
+
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.Switch.Button.UICorner
+G2L["1e"] = Instance.new("UICorner", G2L["1c"]);
+
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Speed.TextLabel
-G2L["1b"] = Instance.new("TextLabel", G2L["13"]);
-G2L["1b"]["TextWrapped"] = true;
-G2L["1b"]["BorderSizePixel"] = 0;
-G2L["1b"]["TextSize"] = 25;
-G2L["1b"]["TextScaled"] = true;
-G2L["1b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["1b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["1b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["1b"]["BackgroundTransparency"] = 1;
-G2L["1b"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
-G2L["1b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["1b"]["Text"] = [[Speed]];
-G2L["1b"]["Position"] = UDim2.new(0, 0, 0.20791, 0);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Speed.TextLabel.UIAspectRatioConstraint
-G2L["1c"] = Instance.new("UIAspectRatioConstraint", G2L["1b"]);
-G2L["1c"]["AspectRatio"] = 3.73913;
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Speed.TextLabel.UITextSizeConstraint
-G2L["1d"] = Instance.new("UITextSizeConstraint", G2L["1b"]);
-G2L["1d"]["MaxTextSize"] = 25;
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot
-G2L["1e"] = Instance.new("Folder", G2L["7"]);
-G2L["1e"]["Name"] = [[Aimbot]];
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.TextLabel
-G2L["1f"] = Instance.new("TextLabel", G2L["1e"]);
+G2L["1f"] = Instance.new("TextLabel", G2L["15"]);
 G2L["1f"]["TextWrapped"] = true;
 G2L["1f"]["BorderSizePixel"] = 0;
 G2L["1f"]["TextSize"] = 25;
@@ -237,444 +242,452 @@ G2L["1f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["1f"]["BackgroundTransparency"] = 1;
 G2L["1f"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
 G2L["1f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["1f"]["Text"] = [[Aimbot]];
-G2L["1f"]["Position"] = UDim2.new(0, 0, 0.30933, 0);
+G2L["1f"]["Text"] = [[Speed]];
+G2L["1f"]["Position"] = UDim2.new(0, 0, 0.20791, 0);
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.TextLabel.UIAspectRatioConstraint
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.TextLabel.UIAspectRatioConstraint
 G2L["20"] = Instance.new("UIAspectRatioConstraint", G2L["1f"]);
 G2L["20"]["AspectRatio"] = 3.73913;
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.TextLabel.UITextSizeConstraint
+-- ReplicatedStorage.VortexV2.Main.Toggle.Speed.TextLabel.UITextSizeConstraint
 G2L["21"] = Instance.new("UITextSizeConstraint", G2L["1f"]);
 G2L["21"]["MaxTextSize"] = 25;
 
 
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot
+G2L["22"] = Instance.new("Folder", G2L["7"]);
+G2L["22"]["Name"] = [[Aimbot]];
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.TextLabel
+G2L["23"] = Instance.new("TextLabel", G2L["22"]);
+G2L["23"]["TextWrapped"] = true;
+G2L["23"]["BorderSizePixel"] = 0;
+G2L["23"]["TextSize"] = 25;
+G2L["23"]["TextScaled"] = true;
+G2L["23"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["23"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["23"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["23"]["BackgroundTransparency"] = 1;
+G2L["23"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
+G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["23"]["Text"] = [[Aimbot]];
+G2L["23"]["Position"] = UDim2.new(0, 0, 0.30933, 0);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.TextLabel.UIAspectRatioConstraint
+G2L["24"] = Instance.new("UIAspectRatioConstraint", G2L["23"]);
+G2L["24"]["AspectRatio"] = 3.73913;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.TextLabel.UITextSizeConstraint
+G2L["25"] = Instance.new("UITextSizeConstraint", G2L["23"]);
+G2L["25"]["MaxTextSize"] = 25;
+
+
 -- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch
-G2L["22"] = Instance.new("Frame", G2L["1e"]);
-G2L["22"]["BorderSizePixel"] = 0;
-G2L["22"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
-G2L["22"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
-G2L["22"]["Position"] = UDim2.new(0.53086, 0, 0.31034, 0);
-G2L["22"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["22"]["Name"] = [[Switch]];
+G2L["26"] = Instance.new("Frame", G2L["22"]);
+G2L["26"]["BorderSizePixel"] = 0;
+G2L["26"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
+G2L["26"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
+G2L["26"]["Position"] = UDim2.new(0.53086, 0, 0.31034, 0);
+G2L["26"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["26"]["Name"] = [[Switch]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.UICorner
-G2L["23"] = Instance.new("UICorner", G2L["22"]);
-G2L["23"]["CornerRadius"] = UDim.new(0, 100);
+G2L["27"] = Instance.new("UICorner", G2L["26"]);
+G2L["27"]["CornerRadius"] = UDim.new(0, 100);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.UIAspectRatioConstraint
-G2L["24"] = Instance.new("UIAspectRatioConstraint", G2L["22"]);
-G2L["24"]["AspectRatio"] = 2.64;
+G2L["28"] = Instance.new("UIAspectRatioConstraint", G2L["26"]);
+G2L["28"]["AspectRatio"] = 2.64;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Click
+G2L["29"] = Instance.new("TextButton", G2L["26"]);
+G2L["29"]["TextWrapped"] = true;
+G2L["29"]["BorderSizePixel"] = 0;
+G2L["29"]["TextSize"] = 14;
+G2L["29"]["TextScaled"] = true;
+G2L["29"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["29"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["29"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["29"]["ZIndex"] = 2;
+G2L["29"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["29"]["BackgroundTransparency"] = 1;
+G2L["29"]["Size"] = UDim2.new(0.91381, 0, 0.9, 0);
+G2L["29"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["29"]["Text"] = [[]];
+G2L["29"]["Name"] = [[Click]];
+G2L["29"]["Position"] = UDim2.new(0.5, 0, 0.55, 0);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Click.UICorner
+G2L["2a"] = Instance.new("UICorner", G2L["29"]);
+G2L["2a"]["CornerRadius"] = UDim.new(0, 100);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Click.UITextSizeConstraint
+G2L["2b"] = Instance.new("UITextSizeConstraint", G2L["29"]);
+G2L["2b"]["MaxTextSize"] = 14;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Button
-G2L["25"] = Instance.new("TextButton", G2L["22"]);
-G2L["25"]["TextWrapped"] = true;
-G2L["25"]["BorderSizePixel"] = 0;
-G2L["25"]["TextSize"] = 14;
-G2L["25"]["TextScaled"] = true;
-G2L["25"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["25"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["25"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["25"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["25"]["Size"] = UDim2.new(0.30303, 0, 0.8, 0);
-G2L["25"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["25"]["Text"] = [[]];
-G2L["25"]["Name"] = [[Button]];
-G2L["25"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Button.UICorner
-G2L["26"] = Instance.new("UICorner", G2L["25"]);
-G2L["26"]["CornerRadius"] = UDim.new(0, 100);
+G2L["2c"] = Instance.new("Frame", G2L["26"]);
+G2L["2c"]["BorderSizePixel"] = 0;
+G2L["2c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2c"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["2c"]["Size"] = UDim2.new(0.303, 0, 0.8, 0);
+G2L["2c"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
+G2L["2c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["Name"] = [[Button]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Button.UIAspectRatioConstraint
-G2L["27"] = Instance.new("UIAspectRatioConstraint", G2L["25"]);
+G2L["2d"] = Instance.new("UIAspectRatioConstraint", G2L["2c"]);
 
 
 
--- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Button.UITextSizeConstraint
-G2L["28"] = Instance.new("UITextSizeConstraint", G2L["25"]);
-G2L["28"]["MaxTextSize"] = 14;
+-- ReplicatedStorage.VortexV2.Main.Toggle.Aimbot.Switch.Button.UICorner
+G2L["2e"] = Instance.new("UICorner", G2L["2c"]);
+
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP
-G2L["29"] = Instance.new("Folder", G2L["7"]);
-G2L["29"]["Name"] = [[ESP]];
+G2L["2f"] = Instance.new("Folder", G2L["7"]);
+G2L["2f"]["Name"] = [[ESP]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP.TextLabel
-G2L["2a"] = Instance.new("TextLabel", G2L["29"]);
-G2L["2a"]["TextWrapped"] = true;
-G2L["2a"]["BorderSizePixel"] = 0;
-G2L["2a"]["TextSize"] = 25;
-G2L["2a"]["TextScaled"] = true;
-G2L["2a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["2a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2a"]["BackgroundTransparency"] = 1;
-G2L["2a"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
-G2L["2a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2a"]["Text"] = [[ESP]];
-G2L["2a"]["Position"] = UDim2.new(0, 0, 0.41075, 0);
+G2L["30"] = Instance.new("TextLabel", G2L["2f"]);
+G2L["30"]["TextWrapped"] = true;
+G2L["30"]["BorderSizePixel"] = 0;
+G2L["30"]["TextSize"] = 25;
+G2L["30"]["TextScaled"] = true;
+G2L["30"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["30"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["30"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["30"]["BackgroundTransparency"] = 1;
+G2L["30"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
+G2L["30"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["30"]["Text"] = [[ESP]];
+G2L["30"]["Position"] = UDim2.new(0, 0, 0.41075, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP.TextLabel.UIAspectRatioConstraint
-G2L["2b"] = Instance.new("UIAspectRatioConstraint", G2L["2a"]);
-G2L["2b"]["AspectRatio"] = 3.73913;
+G2L["31"] = Instance.new("UIAspectRatioConstraint", G2L["30"]);
+G2L["31"]["AspectRatio"] = 3.73913;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP.TextLabel.UITextSizeConstraint
-G2L["2c"] = Instance.new("UITextSizeConstraint", G2L["2a"]);
-G2L["2c"]["MaxTextSize"] = 25;
+G2L["32"] = Instance.new("UITextSizeConstraint", G2L["30"]);
+G2L["32"]["MaxTextSize"] = 25;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch
-G2L["2d"] = Instance.new("Frame", G2L["29"]);
-G2L["2d"]["BorderSizePixel"] = 0;
-G2L["2d"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
-G2L["2d"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
-G2L["2d"]["Position"] = UDim2.new(0.53086, 0, 0.41176, 0);
-G2L["2d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2d"]["Name"] = [[Switch]];
+G2L["33"] = Instance.new("Frame", G2L["2f"]);
+G2L["33"]["BorderSizePixel"] = 0;
+G2L["33"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
+G2L["33"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
+G2L["33"]["Position"] = UDim2.new(0.53086, 0, 0.41176, 0);
+G2L["33"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["33"]["Name"] = [[Switch]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.UICorner
-G2L["2e"] = Instance.new("UICorner", G2L["2d"]);
-G2L["2e"]["CornerRadius"] = UDim.new(0, 100);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button
-G2L["2f"] = Instance.new("TextButton", G2L["2d"]);
-G2L["2f"]["TextWrapped"] = true;
-G2L["2f"]["BorderSizePixel"] = 0;
-G2L["2f"]["TextSize"] = 14;
-G2L["2f"]["TextScaled"] = true;
-G2L["2f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["2f"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["2f"]["Size"] = UDim2.new(0.30303, 0, 0.8, 0);
-G2L["2f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2f"]["Text"] = [[]];
-G2L["2f"]["Name"] = [[Button]];
-G2L["2f"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button.UICorner
-G2L["30"] = Instance.new("UICorner", G2L["2f"]);
-G2L["30"]["CornerRadius"] = UDim.new(0, 100);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button.UIAspectRatioConstraint
-G2L["31"] = Instance.new("UIAspectRatioConstraint", G2L["2f"]);
-
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button.UITextSizeConstraint
-G2L["32"] = Instance.new("UITextSizeConstraint", G2L["2f"]);
-G2L["32"]["MaxTextSize"] = 14;
+G2L["34"] = Instance.new("UICorner", G2L["33"]);
+G2L["34"]["CornerRadius"] = UDim.new(0, 100);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.UIAspectRatioConstraint
-G2L["33"] = Instance.new("UIAspectRatioConstraint", G2L["2d"]);
-G2L["33"]["AspectRatio"] = 2.64;
+G2L["35"] = Instance.new("UIAspectRatioConstraint", G2L["33"]);
+G2L["35"]["AspectRatio"] = 2.64;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Click
+G2L["36"] = Instance.new("TextButton", G2L["33"]);
+G2L["36"]["TextWrapped"] = true;
+G2L["36"]["BorderSizePixel"] = 0;
+G2L["36"]["TextSize"] = 14;
+G2L["36"]["TextScaled"] = true;
+G2L["36"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["36"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["36"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["36"]["ZIndex"] = 2;
+G2L["36"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["36"]["BackgroundTransparency"] = 1;
+G2L["36"]["Size"] = UDim2.new(0.91381, 0, 0.9, 0);
+G2L["36"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["36"]["Text"] = [[]];
+G2L["36"]["Name"] = [[Click]];
+G2L["36"]["Position"] = UDim2.new(0.5, 0, 0.55, 0);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Click.UICorner
+G2L["37"] = Instance.new("UICorner", G2L["36"]);
+G2L["37"]["CornerRadius"] = UDim.new(0, 100);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Click.UITextSizeConstraint
+G2L["38"] = Instance.new("UITextSizeConstraint", G2L["36"]);
+G2L["38"]["MaxTextSize"] = 14;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button
+G2L["39"] = Instance.new("Frame", G2L["33"]);
+G2L["39"]["BorderSizePixel"] = 0;
+G2L["39"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["39"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["39"]["Size"] = UDim2.new(0.303, 0, 0.8, 0);
+G2L["39"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
+G2L["39"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["39"]["Name"] = [[Button]];
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button.UIAspectRatioConstraint
+G2L["3a"] = Instance.new("UIAspectRatioConstraint", G2L["39"]);
+
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.ESP.Switch.Button.UICorner
+G2L["3b"] = Instance.new("UICorner", G2L["39"]);
+
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost
-G2L["34"] = Instance.new("Folder", G2L["7"]);
-G2L["34"]["Name"] = [[Ghost]];
+G2L["3c"] = Instance.new("Folder", G2L["7"]);
+G2L["3c"]["Name"] = [[Ghost]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch
-G2L["35"] = Instance.new("Frame", G2L["34"]);
-G2L["35"]["BorderSizePixel"] = 0;
-G2L["35"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
-G2L["35"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
-G2L["35"]["Position"] = UDim2.new(0.53086, 0, 0.51318, 0);
-G2L["35"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["35"]["Name"] = [[Switch]];
+G2L["3d"] = Instance.new("Frame", G2L["3c"]);
+G2L["3d"]["BorderSizePixel"] = 0;
+G2L["3d"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
+G2L["3d"]["Size"] = UDim2.new(0.40741, 0, 0.05071, 0);
+G2L["3d"]["Position"] = UDim2.new(0.53086, 0, 0.51318, 0);
+G2L["3d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3d"]["Name"] = [[Switch]];
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.UICorner
-G2L["36"] = Instance.new("UICorner", G2L["35"]);
-G2L["36"]["CornerRadius"] = UDim.new(0, 100);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button
-G2L["37"] = Instance.new("TextButton", G2L["35"]);
-G2L["37"]["TextWrapped"] = true;
-G2L["37"]["BorderSizePixel"] = 0;
-G2L["37"]["TextSize"] = 14;
-G2L["37"]["TextScaled"] = true;
-G2L["37"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["37"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["37"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["37"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["37"]["Size"] = UDim2.new(0.30303, 0, 0.8, 0);
-G2L["37"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["37"]["Text"] = [[]];
-G2L["37"]["Name"] = [[Button]];
-G2L["37"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button.UICorner
-G2L["38"] = Instance.new("UICorner", G2L["37"]);
-G2L["38"]["CornerRadius"] = UDim.new(0, 100);
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button.UITextSizeConstraint
-G2L["39"] = Instance.new("UITextSizeConstraint", G2L["37"]);
-G2L["39"]["MaxTextSize"] = 14;
-
-
--- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button.UIAspectRatioConstraint
-G2L["3a"] = Instance.new("UIAspectRatioConstraint", G2L["37"]);
-
+G2L["3e"] = Instance.new("UICorner", G2L["3d"]);
+G2L["3e"]["CornerRadius"] = UDim.new(0, 100);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.UIAspectRatioConstraint
-G2L["3b"] = Instance.new("UIAspectRatioConstraint", G2L["35"]);
-G2L["3b"]["AspectRatio"] = 2.64;
+G2L["3f"] = Instance.new("UIAspectRatioConstraint", G2L["3d"]);
+G2L["3f"]["AspectRatio"] = 2.64;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Click
+G2L["40"] = Instance.new("TextButton", G2L["3d"]);
+G2L["40"]["TextWrapped"] = true;
+G2L["40"]["BorderSizePixel"] = 0;
+G2L["40"]["TextSize"] = 14;
+G2L["40"]["TextScaled"] = true;
+G2L["40"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["40"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["40"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["40"]["ZIndex"] = 2;
+G2L["40"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["40"]["BackgroundTransparency"] = 1;
+G2L["40"]["Size"] = UDim2.new(0.91381, 0, 0.9, 0);
+G2L["40"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["40"]["Text"] = [[]];
+G2L["40"]["Name"] = [[Click]];
+G2L["40"]["Position"] = UDim2.new(0.5, 0, 0.55, 0);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Click.UICorner
+G2L["41"] = Instance.new("UICorner", G2L["40"]);
+G2L["41"]["CornerRadius"] = UDim.new(0, 100);
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Click.UITextSizeConstraint
+G2L["42"] = Instance.new("UITextSizeConstraint", G2L["40"]);
+G2L["42"]["MaxTextSize"] = 14;
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button
+G2L["43"] = Instance.new("Frame", G2L["3d"]);
+G2L["43"]["BorderSizePixel"] = 0;
+G2L["43"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["43"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["43"]["Size"] = UDim2.new(0.303, 0, 0.8, 0);
+G2L["43"]["Position"] = UDim2.new(0.2, 0, 0.5, 0);
+G2L["43"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["43"]["Name"] = [[Button]];
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button.UIAspectRatioConstraint
+G2L["44"] = Instance.new("UIAspectRatioConstraint", G2L["43"]);
+
+
+
+-- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.Switch.Button.UICorner
+G2L["45"] = Instance.new("UICorner", G2L["43"]);
+
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.TextLabel
-G2L["3c"] = Instance.new("TextLabel", G2L["34"]);
-G2L["3c"]["TextWrapped"] = true;
-G2L["3c"]["BorderSizePixel"] = 0;
-G2L["3c"]["TextSize"] = 25;
-G2L["3c"]["TextScaled"] = true;
-G2L["3c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["3c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["3c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["3c"]["BackgroundTransparency"] = 1;
-G2L["3c"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
-G2L["3c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3c"]["Text"] = [[Ghost]];
-G2L["3c"]["Position"] = UDim2.new(0, 0, 0.51217, 0);
+G2L["46"] = Instance.new("TextLabel", G2L["3c"]);
+G2L["46"]["TextWrapped"] = true;
+G2L["46"]["BorderSizePixel"] = 0;
+G2L["46"]["TextSize"] = 25;
+G2L["46"]["TextScaled"] = true;
+G2L["46"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["46"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["46"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["46"]["BackgroundTransparency"] = 1;
+G2L["46"]["Size"] = UDim2.new(0.53086, 0, 0.04665, 0);
+G2L["46"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["46"]["Text"] = [[Ghost]];
+G2L["46"]["Position"] = UDim2.new(0, 0, 0.51217, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.TextLabel.UITextSizeConstraint
-G2L["3d"] = Instance.new("UITextSizeConstraint", G2L["3c"]);
-G2L["3d"]["MaxTextSize"] = 25;
+G2L["47"] = Instance.new("UITextSizeConstraint", G2L["46"]);
+G2L["47"]["MaxTextSize"] = 25;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle.Ghost.TextLabel.UIAspectRatioConstraint
-G2L["3e"] = Instance.new("UIAspectRatioConstraint", G2L["3c"]);
-G2L["3e"]["AspectRatio"] = 3.73913;
+G2L["48"] = Instance.new("UIAspectRatioConstraint", G2L["46"]);
+G2L["48"]["AspectRatio"] = 3.73913;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle//
-G2L["3f"] = Instance.new("TextLabel", G2L["2"]);
-G2L["3f"]["TextWrapped"] = true;
-G2L["3f"]["BorderSizePixel"] = 0;
-G2L["3f"]["TextSize"] = 23;
-G2L["3f"]["TextScaled"] = true;
-G2L["3f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["3f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["3f"]["BackgroundTransparency"] = 1;
-G2L["3f"]["Size"] = UDim2.new(0.75309, 0, 0.0568, 0);
-G2L["3f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3f"]["Text"] = [[Toggle]];
-G2L["3f"]["Name"] = [[Toggle//]];
-G2L["3f"]["Position"] = UDim2.new(0.12346, 0, 0.03448, 0);
+G2L["49"] = Instance.new("TextLabel", G2L["2"]);
+G2L["49"]["TextWrapped"] = true;
+G2L["49"]["BorderSizePixel"] = 0;
+G2L["49"]["TextSize"] = 23;
+G2L["49"]["TextScaled"] = true;
+G2L["49"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["49"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["49"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["49"]["BackgroundTransparency"] = 1;
+G2L["49"]["Size"] = UDim2.new(0.75309, 0, 0.0568, 0);
+G2L["49"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["49"]["Text"] = [[Toggle]];
+G2L["49"]["Name"] = [[Toggle//]];
+G2L["49"]["Position"] = UDim2.new(0.12346, 0, 0.03448, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle//.UIAspectRatioConstraint
-G2L["40"] = Instance.new("UIAspectRatioConstraint", G2L["3f"]);
-G2L["40"]["AspectRatio"] = 4.35714;
+G2L["4a"] = Instance.new("UIAspectRatioConstraint", G2L["49"]);
+G2L["4a"]["AspectRatio"] = 4.35714;
 
 
 -- ReplicatedStorage.VortexV2.Main.Toggle//.UITextSizeConstraint
-G2L["41"] = Instance.new("UITextSizeConstraint", G2L["3f"]);
-G2L["41"]["MaxTextSize"] = 23;
+G2L["4b"] = Instance.new("UITextSizeConstraint", G2L["49"]);
+G2L["4b"]["MaxTextSize"] = 23;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting//
-G2L["42"] = Instance.new("TextLabel", G2L["2"]);
-G2L["42"]["TextWrapped"] = true;
-G2L["42"]["BorderSizePixel"] = 0;
-G2L["42"]["TextSize"] = 23;
-G2L["42"]["TextScaled"] = true;
-G2L["42"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["42"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["42"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["42"]["BackgroundTransparency"] = 1;
-G2L["42"]["Size"] = UDim2.new(0.75309, 0, 0.0568, 0);
-G2L["42"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["42"]["Text"] = [[Speed]];
-G2L["42"]["Name"] = [[SpeedSetting//]];
-G2L["42"]["Position"] = UDim2.new(0.12346, 0, 0.6117, 0);
+G2L["4c"] = Instance.new("TextLabel", G2L["2"]);
+G2L["4c"]["TextWrapped"] = true;
+G2L["4c"]["BorderSizePixel"] = 0;
+G2L["4c"]["TextSize"] = 23;
+G2L["4c"]["TextScaled"] = true;
+G2L["4c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4c"]["BackgroundTransparency"] = 1;
+G2L["4c"]["Size"] = UDim2.new(0.75309, 0, 0.0568, 0);
+G2L["4c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4c"]["Text"] = [[Speed]];
+G2L["4c"]["Name"] = [[SpeedSetting//]];
+G2L["4c"]["Position"] = UDim2.new(0.12346, 0, 0.6117, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting//.UIAspectRatioConstraint
-G2L["43"] = Instance.new("UIAspectRatioConstraint", G2L["42"]);
-G2L["43"]["AspectRatio"] = 4.35714;
+G2L["4d"] = Instance.new("UIAspectRatioConstraint", G2L["4c"]);
+G2L["4d"]["AspectRatio"] = 4.35714;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting//.UITextSizeConstraint
-G2L["44"] = Instance.new("UITextSizeConstraint", G2L["42"]);
-G2L["44"]["MaxTextSize"] = 23;
+G2L["4e"] = Instance.new("UITextSizeConstraint", G2L["4c"]);
+G2L["4e"]["MaxTextSize"] = 23;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting
-G2L["45"] = Instance.new("Folder", G2L["2"]);
-G2L["45"]["Name"] = [[SpeedSetting]];
+G2L["4f"] = Instance.new("Folder", G2L["2"]);
+G2L["4f"]["Name"] = [[SpeedSetting]];
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.FlySpeed//
-G2L["46"] = Instance.new("TextLabel", G2L["45"]);
-G2L["46"]["TextWrapped"] = true;
-G2L["46"]["BorderSizePixel"] = 0;
-G2L["46"]["TextSize"] = 14;
-G2L["46"]["TextScaled"] = true;
-G2L["46"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["46"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["46"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["46"]["BackgroundTransparency"] = 1;
-G2L["46"]["Size"] = UDim2.new(0.75309, 0, 0.03448, 0);
-G2L["46"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["46"]["Text"] = [[FlySpeed]];
-G2L["46"]["Name"] = [[FlySpeed//]];
-G2L["46"]["Position"] = UDim2.new(0.12346, 0, 0.66888, 0);
+G2L["50"] = Instance.new("TextLabel", G2L["4f"]);
+G2L["50"]["TextWrapped"] = true;
+G2L["50"]["BorderSizePixel"] = 0;
+G2L["50"]["TextSize"] = 14;
+G2L["50"]["TextScaled"] = true;
+G2L["50"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["50"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["50"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["50"]["BackgroundTransparency"] = 1;
+G2L["50"]["Size"] = UDim2.new(0.75309, 0, 0.03448, 0);
+G2L["50"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["50"]["Text"] = [[FlySpeed]];
+G2L["50"]["Name"] = [[FlySpeed//]];
+G2L["50"]["Position"] = UDim2.new(0.12346, 0, 0.66888, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.FlySpeed//.UITextSizeConstraint
-G2L["47"] = Instance.new("UITextSizeConstraint", G2L["46"]);
-G2L["47"]["MaxTextSize"] = 14;
+G2L["51"] = Instance.new("UITextSizeConstraint", G2L["50"]);
+G2L["51"]["MaxTextSize"] = 14;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.FlySpeed//.UIAspectRatioConstraint
-G2L["48"] = Instance.new("UIAspectRatioConstraint", G2L["46"]);
-G2L["48"]["AspectRatio"] = 7.17647;
+G2L["52"] = Instance.new("UIAspectRatioConstraint", G2L["50"]);
+G2L["52"]["AspectRatio"] = 7.17647;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.WalkSpeed//
-G2L["49"] = Instance.new("TextLabel", G2L["45"]);
-G2L["49"]["TextWrapped"] = true;
-G2L["49"]["BorderSizePixel"] = 0;
-G2L["49"]["TextSize"] = 14;
-G2L["49"]["TextScaled"] = true;
-G2L["49"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["49"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["49"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["49"]["BackgroundTransparency"] = 1;
-G2L["49"]["Size"] = UDim2.new(0.75309, 0, 0.03448, 0);
-G2L["49"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["49"]["Text"] = [[WalkSpeed]];
-G2L["49"]["Name"] = [[WalkSpeed//]];
-G2L["49"]["Position"] = UDim2.new(0.12346, 0, 0.8247, 0);
+G2L["53"] = Instance.new("TextLabel", G2L["4f"]);
+G2L["53"]["TextWrapped"] = true;
+G2L["53"]["BorderSizePixel"] = 0;
+G2L["53"]["TextSize"] = 14;
+G2L["53"]["TextScaled"] = true;
+G2L["53"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["53"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["53"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["53"]["BackgroundTransparency"] = 1;
+G2L["53"]["Size"] = UDim2.new(0.75309, 0, 0.03448, 0);
+G2L["53"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["53"]["Text"] = [[WalkSpeed]];
+G2L["53"]["Name"] = [[WalkSpeed//]];
+G2L["53"]["Position"] = UDim2.new(0.12346, 0, 0.8247, 0);
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.WalkSpeed//.UITextSizeConstraint
-G2L["4a"] = Instance.new("UITextSizeConstraint", G2L["49"]);
-G2L["4a"]["MaxTextSize"] = 14;
+G2L["54"] = Instance.new("UITextSizeConstraint", G2L["53"]);
+G2L["54"]["MaxTextSize"] = 14;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.WalkSpeed//.UIAspectRatioConstraint
-G2L["4b"] = Instance.new("UIAspectRatioConstraint", G2L["49"]);
-G2L["4b"]["AspectRatio"] = 7.17647;
+G2L["55"] = Instance.new("UIAspectRatioConstraint", G2L["53"]);
+G2L["55"]["AspectRatio"] = 7.17647;
 
 
 -- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly
-G2L["4c"] = Instance.new("Frame", G2L["45"]);
-G2L["4c"]["BorderSizePixel"] = 0;
-G2L["4c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4c"]["Size"] = UDim2.new(0.72691, 0, 0.00853, 0);
-G2L["4c"]["Position"] = UDim2.new(0.12981, 0, 0.73649, 0);
-G2L["4c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4c"]["Name"] = [[Fly]];
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.UICorner
-G2L["4d"] = Instance.new("UICorner", G2L["4c"]);
-
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton
-G2L["4e"] = Instance.new("TextButton", G2L["4c"]);
-G2L["4e"]["TextWrapped"] = true;
-G2L["4e"]["BorderSizePixel"] = 0;
-G2L["4e"]["TextSize"] = 14;
-G2L["4e"]["TextScaled"] = true;
-G2L["4e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4e"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
-G2L["4e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4e"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["4e"]["Size"] = UDim2.new(0.17857, 0, 5, 0);
-G2L["4e"]["BorderColor3"] = Color3.fromRGB(141, 141, 141);
-G2L["4e"]["Text"] = [[]];
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton.UICorner
-G2L["4f"] = Instance.new("UICorner", G2L["4e"]);
-G2L["4f"]["CornerRadius"] = UDim.new(0, 5);
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton.UITextSizeConstraint
-G2L["50"] = Instance.new("UITextSizeConstraint", G2L["4e"]);
-G2L["50"]["MaxTextSize"] = 14;
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton.UIAspectRatioConstraint
-G2L["51"] = Instance.new("UIAspectRatioConstraint", G2L["4e"]);
-
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.SpeedShow
-G2L["52"] = Instance.new("TextLabel", G2L["4c"]);
-G2L["52"]["TextWrapped"] = true;
-G2L["52"]["BorderSizePixel"] = 0;
-G2L["52"]["TextSize"] = 14;
-G2L["52"]["TextScaled"] = true;
-G2L["52"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["52"]["FontFace"] = Font.new([[rbxasset://fonts/families/Jura.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["52"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["52"]["BackgroundTransparency"] = 1;
-G2L["52"]["Size"] = UDim2.new(0.63095, 0, 3, 0);
-G2L["52"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["52"]["Text"] = [[50]];
-G2L["52"]["Name"] = [[SpeedShow]];
-G2L["52"]["Position"] = UDim2.new(0.19048, 0, 4.66667, 0);
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.SpeedShow.UITextSizeConstraint
-G2L["53"] = Instance.new("UITextSizeConstraint", G2L["52"]);
-G2L["53"]["MaxTextSize"] = 14;
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.SpeedShow.UIAspectRatioConstraint
-G2L["54"] = Instance.new("UIAspectRatioConstraint", G2L["52"]);
-G2L["54"]["AspectRatio"] = 5.88889;
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.UIAspectRatioConstraint
-G2L["55"] = Instance.new("UIAspectRatioConstraint", G2L["4c"]);
-G2L["55"]["AspectRatio"] = 28;
-
-
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk
-G2L["56"] = Instance.new("Frame", G2L["45"]);
+G2L["56"] = Instance.new("Frame", G2L["4f"]);
 G2L["56"]["BorderSizePixel"] = 0;
 G2L["56"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["56"]["Size"] = UDim2.new(0.72691, 0, 0.00853, 0);
-G2L["56"]["Position"] = UDim2.new(0.12981, 0, 0.89858, 0);
+G2L["56"]["Position"] = UDim2.new(0.12981, 0, 0.73649, 0);
 G2L["56"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["56"]["Name"] = [[Walk]];
+G2L["56"]["Name"] = [[Fly]];
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.UICorner
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.UICorner
 G2L["57"] = Instance.new("UICorner", G2L["56"]);
 
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton
 G2L["58"] = Instance.new("TextButton", G2L["56"]);
 G2L["58"]["TextWrapped"] = true;
 G2L["58"]["BorderSizePixel"] = 0;
@@ -689,22 +702,22 @@ G2L["58"]["BorderColor3"] = Color3.fromRGB(141, 141, 141);
 G2L["58"]["Text"] = [[]];
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton.UICorner
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton.UICorner
 G2L["59"] = Instance.new("UICorner", G2L["58"]);
 G2L["59"]["CornerRadius"] = UDim.new(0, 5);
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton.UITextSizeConstraint
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton.UITextSizeConstraint
 G2L["5a"] = Instance.new("UITextSizeConstraint", G2L["58"]);
 G2L["5a"]["MaxTextSize"] = 14;
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton.UIAspectRatioConstraint
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.TextButton.UIAspectRatioConstraint
 G2L["5b"] = Instance.new("UIAspectRatioConstraint", G2L["58"]);
 
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.SpeedShow
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.SpeedShow
 G2L["5c"] = Instance.new("TextLabel", G2L["56"]);
 G2L["5c"]["TextWrapped"] = true;
 G2L["5c"]["BorderSizePixel"] = 0;
@@ -721,83 +734,161 @@ G2L["5c"]["Name"] = [[SpeedShow]];
 G2L["5c"]["Position"] = UDim2.new(0.19048, 0, 4.66667, 0);
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.SpeedShow.UITextSizeConstraint
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.SpeedShow.UITextSizeConstraint
 G2L["5d"] = Instance.new("UITextSizeConstraint", G2L["5c"]);
 G2L["5d"]["MaxTextSize"] = 14;
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.SpeedShow.UIAspectRatioConstraint
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.SpeedShow.UIAspectRatioConstraint
 G2L["5e"] = Instance.new("UIAspectRatioConstraint", G2L["5c"]);
 G2L["5e"]["AspectRatio"] = 5.88889;
 
 
--- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.UIAspectRatioConstraint
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Fly.UIAspectRatioConstraint
 G2L["5f"] = Instance.new("UIAspectRatioConstraint", G2L["56"]);
 G2L["5f"]["AspectRatio"] = 28;
 
 
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk
+G2L["60"] = Instance.new("Frame", G2L["4f"]);
+G2L["60"]["BorderSizePixel"] = 0;
+G2L["60"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["60"]["Size"] = UDim2.new(0.72691, 0, 0.00853, 0);
+G2L["60"]["Position"] = UDim2.new(0.12981, 0, 0.89858, 0);
+G2L["60"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["60"]["Name"] = [[Walk]];
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.UICorner
+G2L["61"] = Instance.new("UICorner", G2L["60"]);
+
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton
+G2L["62"] = Instance.new("TextButton", G2L["60"]);
+G2L["62"]["TextWrapped"] = true;
+G2L["62"]["BorderSizePixel"] = 0;
+G2L["62"]["TextSize"] = 14;
+G2L["62"]["TextScaled"] = true;
+G2L["62"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["62"]["BackgroundColor3"] = Color3.fromRGB(121, 121, 121);
+G2L["62"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["62"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["62"]["Size"] = UDim2.new(0.17857, 0, 5, 0);
+G2L["62"]["BorderColor3"] = Color3.fromRGB(141, 141, 141);
+G2L["62"]["Text"] = [[]];
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton.UICorner
+G2L["63"] = Instance.new("UICorner", G2L["62"]);
+G2L["63"]["CornerRadius"] = UDim.new(0, 5);
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton.UITextSizeConstraint
+G2L["64"] = Instance.new("UITextSizeConstraint", G2L["62"]);
+G2L["64"]["MaxTextSize"] = 14;
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.TextButton.UIAspectRatioConstraint
+G2L["65"] = Instance.new("UIAspectRatioConstraint", G2L["62"]);
+
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.SpeedShow
+G2L["66"] = Instance.new("TextLabel", G2L["60"]);
+G2L["66"]["TextWrapped"] = true;
+G2L["66"]["BorderSizePixel"] = 0;
+G2L["66"]["TextSize"] = 14;
+G2L["66"]["TextScaled"] = true;
+G2L["66"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["66"]["FontFace"] = Font.new([[rbxasset://fonts/families/Jura.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["66"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["66"]["BackgroundTransparency"] = 1;
+G2L["66"]["Size"] = UDim2.new(0.63095, 0, 3, 0);
+G2L["66"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["66"]["Text"] = [[50]];
+G2L["66"]["Name"] = [[SpeedShow]];
+G2L["66"]["Position"] = UDim2.new(0.19048, 0, 4.66667, 0);
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.SpeedShow.UITextSizeConstraint
+G2L["67"] = Instance.new("UITextSizeConstraint", G2L["66"]);
+G2L["67"]["MaxTextSize"] = 14;
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.SpeedShow.UIAspectRatioConstraint
+G2L["68"] = Instance.new("UIAspectRatioConstraint", G2L["66"]);
+G2L["68"]["AspectRatio"] = 5.88889;
+
+
+-- ReplicatedStorage.VortexV2.Main.SpeedSetting.Walk.UIAspectRatioConstraint
+G2L["69"] = Instance.new("UIAspectRatioConstraint", G2L["60"]);
+G2L["69"]["AspectRatio"] = 28;
+
+
 -- ReplicatedStorage.VortexV2.Main.UIAspectRatioConstraint
-G2L["60"] = Instance.new("UIAspectRatioConstraint", G2L["2"]);
-G2L["60"]["AspectRatio"] = 0.3286;
+G2L["6a"] = Instance.new("UIAspectRatioConstraint", G2L["2"]);
+G2L["6a"]["AspectRatio"] = 0.3286;
 
 
 -- ReplicatedStorage.VortexV2.Main.UIGradient
-G2L["61"] = Instance.new("UIGradient", G2L["2"]);
-G2L["61"]["Rotation"] = 30;
-G2L["61"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 66, 66)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(148, 148, 148))};
+G2L["6b"] = Instance.new("UIGradient", G2L["2"]);
+G2L["6b"]["Rotation"] = 30;
+G2L["6b"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 66, 66)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(148, 148, 148))};
 
 
 -- ReplicatedStorage.VortexV2.Setting
-G2L["62"] = Instance.new("Frame", G2L["1"]);
-G2L["62"]["BorderSizePixel"] = 0;
-G2L["62"]["BackgroundColor3"] = Color3.fromRGB(57, 57, 57);
-G2L["62"]["Size"] = UDim2.new(0.09164, 0, 0.44458, 0);
-G2L["62"]["Position"] = UDim2.new(0.77795, 0, 0.27686, 0);
-G2L["62"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["62"]["Name"] = [[Setting]];
+G2L["6c"] = Instance.new("Frame", G2L["1"]);
+G2L["6c"]["Visible"] = false;
+G2L["6c"]["BorderSizePixel"] = 0;
+G2L["6c"]["BackgroundColor3"] = Color3.fromRGB(57, 57, 57);
+G2L["6c"]["Size"] = UDim2.new(0.09164, 0, 0.44458, 0);
+G2L["6c"]["Position"] = UDim2.new(0.77795, 0, 0.27686, 0);
+G2L["6c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6c"]["Name"] = [[Setting]];
 
 
 -- ReplicatedStorage.VortexV2.Setting.UICorner
-G2L["63"] = Instance.new("UICorner", G2L["62"]);
+G2L["6d"] = Instance.new("UICorner", G2L["6c"]);
 
 
 
 -- ReplicatedStorage.VortexV2.Setting.VortexV2
-G2L["64"] = Instance.new("TextLabel", G2L["62"]);
-G2L["64"]["TextWrapped"] = true;
-G2L["64"]["BorderSizePixel"] = 0;
-G2L["64"]["TextSize"] = 14;
-G2L["64"]["TextScaled"] = true;
-G2L["64"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["64"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["64"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["64"]["BackgroundTransparency"] = 1;
-G2L["64"]["Size"] = UDim2.new(0.75309, 0, 0.03448, 0);
-G2L["64"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["64"]["Text"] = [[VortexV2]];
-G2L["64"]["Name"] = [[VortexV2]];
-G2L["64"]["Position"] = UDim2.new(0.11728, 0, 0, 0);
+G2L["6e"] = Instance.new("TextLabel", G2L["6c"]);
+G2L["6e"]["TextWrapped"] = true;
+G2L["6e"]["BorderSizePixel"] = 0;
+G2L["6e"]["TextSize"] = 14;
+G2L["6e"]["TextScaled"] = true;
+G2L["6e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6e"]["BackgroundTransparency"] = 1;
+G2L["6e"]["Size"] = UDim2.new(0.75309, 0, 0.03448, 0);
+G2L["6e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6e"]["Text"] = [[VortexV2]];
+G2L["6e"]["Name"] = [[VortexV2]];
+G2L["6e"]["Position"] = UDim2.new(0.11728, 0, 0, 0);
 
 
 -- ReplicatedStorage.VortexV2.Setting.VortexV2.UIAspectRatioConstraint
-G2L["65"] = Instance.new("UIAspectRatioConstraint", G2L["64"]);
-G2L["65"]["AspectRatio"] = 7.17647;
+G2L["6f"] = Instance.new("UIAspectRatioConstraint", G2L["6e"]);
+G2L["6f"]["AspectRatio"] = 7.17647;
 
 
 -- ReplicatedStorage.VortexV2.Setting.VortexV2.UITextSizeConstraint
-G2L["66"] = Instance.new("UITextSizeConstraint", G2L["64"]);
-G2L["66"]["MaxTextSize"] = 14;
+G2L["70"] = Instance.new("UITextSizeConstraint", G2L["6e"]);
+G2L["70"]["MaxTextSize"] = 14;
 
 
 -- ReplicatedStorage.VortexV2.Setting.UIAspectRatioConstraint
-G2L["67"] = Instance.new("UIAspectRatioConstraint", G2L["62"]);
-G2L["67"]["AspectRatio"] = 0.3286;
+G2L["71"] = Instance.new("UIAspectRatioConstraint", G2L["6c"]);
+G2L["71"]["AspectRatio"] = 0.3286;
 
 
 -- ReplicatedStorage.VortexV2.Setting.UIGradient
-G2L["68"] = Instance.new("UIGradient", G2L["62"]);
-G2L["68"]["Rotation"] = 30;
-G2L["68"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 66, 66)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(148, 148, 148))};
+G2L["72"] = Instance.new("UIGradient", G2L["6c"]);
+G2L["72"]["Rotation"] = 30;
+G2L["72"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(66, 66, 66)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(148, 148, 148))};
 
 --[[서비스 및 플레이어 정보]]
 
@@ -823,11 +914,19 @@ local SettingFrame = ScreenGui:WaitForChild("Setting")
 --[[UI / 메인 프레임 버튼]]
 
 local ToggleFolder = MainFrame:WaitForChild("Toggle")
-local GhostButton = ToggleFolder:WaitForChild("Ghost"):WaitForChild("Switch"):WaitForChild("Button")
-local ESPButton = ToggleFolder:WaitForChild("ESP"):WaitForChild("Switch"):WaitForChild("Button")
-local FlyButton = ToggleFolder:WaitForChild("Fly"):WaitForChild("Switch"):WaitForChild("Button")
-local SpeedButton = ToggleFolder:WaitForChild("Speed"):WaitForChild("Switch"):WaitForChild("Button")
-local AimbotButton = ToggleFolder:WaitForChild("Aimbot"):WaitForChild("Switch"):WaitForChild("Button")
+local GhostButton = ToggleFolder:WaitForChild("Ghost"):WaitForChild("Switch"):WaitForChild("Click")
+local ESPButton = ToggleFolder:WaitForChild("ESP"):WaitForChild("Switch"):WaitForChild("Click")
+local FlyButton = ToggleFolder:WaitForChild("Fly"):WaitForChild("Switch"):WaitForChild("Click")
+local SpeedButton = ToggleFolder:WaitForChild("Speed"):WaitForChild("Switch"):WaitForChild("Click")
+local AimbotButton = ToggleFolder:WaitForChild("Aimbot"):WaitForChild("Switch"):WaitForChild("Click")
+
+local GhostSwitch = ToggleFolder:WaitForChild("Ghost"):WaitForChild("Switch"):WaitForChild("Button")
+local ESPSwitch = ToggleFolder:WaitForChild("ESP"):WaitForChild("Switch"):WaitForChild("Button")
+local FlySwitch = ToggleFolder:WaitForChild("Fly"):WaitForChild("Switch"):WaitForChild("Button")
+local SpeedSwitch = ToggleFolder:WaitForChild("Speed"):WaitForChild("Switch"):WaitForChild("Button")
+local AimbotSwitch = ToggleFolder:WaitForChild("Aimbot"):WaitForChild("Switch"):WaitForChild("Button")
+
+
 
 local Ghost = false
 local ESP = false
@@ -1029,66 +1128,15 @@ local AimKey = Enum.UserInputType.MouseButton2
 
 local aiming = false
 local originalAutoRotate = true
-local IsSwap = false
 
-local NoAimbotPlayer = {
+local NoAimbotPlayer = { "famas9090", "Swee0527"
 	-- "PlayerName",
 }
 
-local AimRadius = 1000
-local AimTargets = {}
-local AimTargetIndex = 0
 local CurrentAimTarget = nil
-local LastTargetChange = 0
-local TargetChangeDelay = 0.12
 
 local function IsNoAimbotPlayer(target)
 	return table.find(NoAimbotPlayer, target.Name) ~= nil
-end
-
-local AimCircle = Instance.new("Frame")
-AimCircle.Name = "AimCircle"
-AimCircle.AnchorPoint = Vector2.new(0.5, 0.5)
-AimCircle.Position = UDim2.fromScale(0.5, 0.5)
-AimCircle.Size = UDim2.fromOffset(AimRadius * 2, AimRadius * 2)
-AimCircle.BackgroundTransparency = 1
-AimCircle.Visible = false
-AimCircle.Parent = ScreenGui
-
-local AimCircleCorner = Instance.new("UICorner")
-AimCircleCorner.CornerRadius = UDim.new(1, 0)
-AimCircleCorner.Parent = AimCircle
-
-local AimCircleStroke = Instance.new("UIStroke")
-AimCircleStroke.Thickness = 3
-AimCircleStroke.Color = Color3.fromRGB(70, 255, 120)
-AimCircleStroke.Transparency = 0.15
-AimCircleStroke.Parent = AimCircle
-
-local function GetScreenDistance(worldPosition)
-	local viewportPoint, onScreen = camera:WorldToViewportPoint(worldPosition)
-
-	if not onScreen then
-		return nil
-	end
-
-	local screenCenter = Vector2.new(
-		camera.ViewportSize.X / 2,
-		camera.ViewportSize.Y / 2
-	)
-
-	local targetScreenPosition = Vector2.new(viewportPoint.X, viewportPoint.Y)
-	return (targetScreenPosition - screenCenter).Magnitude
-end
-
-local function IsInAimCircle(worldPosition)
-	local distance = GetScreenDistance(worldPosition)
-
-	if not distance then
-		return false
-	end
-
-	return distance <= AimRadius
 end
 
 local function IsValidAimTarget(target)
@@ -1099,134 +1147,42 @@ local function IsValidAimTarget(target)
 
 	local head = target.Character:FindFirstChild("Head")
 	local humanoid = target.Character:FindFirstChild("Humanoid")
+	local root = target.Character:FindFirstChild("HumanoidRootPart")
 
-	if not head or not humanoid then return false end
+	if not head or not humanoid or not root then return false end
 	if humanoid.Health <= 0 then return false end
 
 	return true
 end
 
-local function RefreshAimTargets()
-	table.clear(AimTargets)
+local function GetPlayerDistance(target)
+	local myCharacter = player.Character
+	local myRoot = myCharacter and myCharacter:FindFirstChild("HumanoidRootPart")
+	local targetRoot = target.Character and target.Character:FindFirstChild("HumanoidRootPart")
+
+	if not myRoot or not targetRoot then
+		return math.huge
+	end
+
+	return (myRoot.Position - targetRoot.Position).Magnitude
+end
+
+local function GetClosestPlayer()
+	local closestPlayer = nil
+	local closestDistance = math.huge
 
 	for _, target in pairs(Players:GetPlayers()) do
 		if IsValidAimTarget(target) then
-			local head = target.Character:FindFirstChild("Head")
+			local distance = GetPlayerDistance(target)
 
-			if head and IsInAimCircle(head.Position) then
-				table.insert(AimTargets, target)
+			if distance < closestDistance then
+				closestDistance = distance
+				closestPlayer = target
 			end
 		end
 	end
 
-	table.sort(AimTargets, function(a, b)
-		local aHead = a.Character and a.Character:FindFirstChild("Head")
-		local bHead = b.Character and b.Character:FindFirstChild("Head")
-
-		if not aHead or not bHead then
-			return false
-		end
-
-		local aDistance = GetScreenDistance(aHead.Position) or math.huge
-		local bDistance = GetScreenDistance(bHead.Position) or math.huge
-
-		return aDistance < bDistance
-	end)
-end
-
-local function GetClosestAimTarget()
-	RefreshAimTargets()
-
-	if #AimTargets == 0 then
-		return nil
-	end
-
-	return AimTargets[1]
-end
-
-local function GetNextAimTarget()
-	if not IsSwap then
-		CurrentAimTarget = GetClosestAimTarget()
-
-		if not CurrentAimTarget then
-			AimTargetIndex = 0
-		end
-
-		return CurrentAimTarget
-	end
-
-	RefreshAimTargets()
-
-	if #AimTargets == 0 then
-		AimTargetIndex = 0
-		CurrentAimTarget = nil
-		return nil
-	end
-
-	AimTargetIndex += 1
-
-	if AimTargetIndex > #AimTargets then
-		AimTargetIndex = 1
-	end
-
-	CurrentAimTarget = AimTargets[AimTargetIndex]
-	return CurrentAimTarget
-end
-
-local function GetMotor(character, motorName)
-	for _, object in pairs(character:GetDescendants()) do
-		if object:IsA("Motor6D") and object.Name == motorName then
-			return object
-		end
-	end
-
-	return nil
-end
-
-local function ResetArmAim(character)
-	if not character then return end
-
-	local rightShoulder = GetMotor(character, "RightShoulder") or GetMotor(character, "Right Shoulder")
-	local leftShoulder = GetMotor(character, "LeftShoulder") or GetMotor(character, "Left Shoulder")
-	local neck = GetMotor(character, "Neck")
-	local waist = GetMotor(character, "Waist")
-
-	if rightShoulder then rightShoulder.Transform = CFrame.new() end
-	if leftShoulder then leftShoulder.Transform = CFrame.new() end
-	if neck then neck.Transform = CFrame.new() end
-	if waist then waist.Transform = CFrame.new() end
-end
-
-local function AimArmsAt(character, targetPosition)
-	local root = character and character:FindFirstChild("HumanoidRootPart")
-	if not root then return end
-
-	local rightShoulder = GetMotor(character, "RightShoulder") or GetMotor(character, "Right Shoulder")
-	local leftShoulder = GetMotor(character, "LeftShoulder") or GetMotor(character, "Left Shoulder")
-	local neck = GetMotor(character, "Neck")
-	local waist = GetMotor(character, "Waist")
-
-	local localTarget = root.CFrame:PointToObjectSpace(targetPosition)
-	local flatDistance = Vector2.new(localTarget.X, localTarget.Z).Magnitude
-	local pitch = -math.atan2(localTarget.Y, flatDistance)
-
-	pitch = math.clamp(pitch, math.rad(-65), math.rad(65))
-
-	if rightShoulder then
-		rightShoulder.Transform = CFrame.Angles(pitch, 0, 0)
-	end
-
-	if leftShoulder then
-		leftShoulder.Transform = CFrame.Angles(pitch, 0, 0)
-	end
-
-	if neck then
-		neck.Transform = CFrame.Angles(pitch * 0.35, 0, 0)
-	end
-
-	if waist then
-		waist.Transform = CFrame.Angles(pitch * 0.25, 0, 0)
-	end
+	return closestPlayer
 end
 
 UserInputService.InputBegan:Connect(function(input, processed)
@@ -1259,8 +1215,6 @@ UserInputService.InputEnded:Connect(function(input)
 			if humanoid then
 				humanoid.AutoRotate = originalAutoRotate
 			end
-
-			ResetArmAim(character)
 		end
 	end
 end)
@@ -1269,36 +1223,22 @@ RunService:BindToRenderStep(
 	"Aimbot",
 	Enum.RenderPriority.Camera.Value + 1,
 	function()
-		AimCircle.Visible = Aimbot
-
-		local character = player.Character
-
 		if not Aimbot then
 			CurrentAimTarget = nil
-			AimTargetIndex = 0
-			ResetArmAim(character)
 			return
 		end
 
 		if not aiming then
-			ResetArmAim(character)
+			CurrentAimTarget = nil
 			return
 		end
 
-		if IsSwap then
-			if os.clock() - LastTargetChange >= TargetChangeDelay then
-				LastTargetChange = os.clock()
-				GetNextAimTarget()
-			end
-		else
-			GetNextAimTarget()
-		end
+		CurrentAimTarget = GetClosestPlayer()
 
 		local target = CurrentAimTarget
 
 		if not IsValidAimTarget(target) then
 			CurrentAimTarget = nil
-			ResetArmAim(character)
 			return
 		end
 
@@ -1306,10 +1246,10 @@ RunService:BindToRenderStep(
 
 		if not head then
 			CurrentAimTarget = nil
-			ResetArmAim(character)
 			return
 		end
 
+		local character = player.Character
 		local root = character and character:FindFirstChild("HumanoidRootPart")
 
 		if root then
@@ -1323,8 +1263,6 @@ RunService:BindToRenderStep(
 			)
 		end
 
-		AimArmsAt(character, head.Position)
-
 		camera.CFrame = CFrame.lookAt(
 			camera.CFrame.Position,
 			head.Position
@@ -1332,36 +1270,372 @@ RunService:BindToRenderStep(
 	end
 )
 
+--[[ESP 함수]]
+
+local ESPObjects = {}
+local ESPColor = Color3.fromRGB(70, 255, 120)
+
+local NoESPPlayer = {
+	-- "PlayerName",
+}
+
+local function IsNoESPPlayer(target)
+	return table.find(NoESPPlayer, target.Name) ~= nil
+end
+
+local function RemoveESP(target)
+	local data = ESPObjects[target]
+
+	if not data then
+		return
+	end
+
+	if data.Highlight then
+		data.Highlight:Destroy()
+	end
+
+	if data.Billboard then
+		data.Billboard:Destroy()
+	end
+
+	ESPObjects[target] = nil
+end
+
+local function CreateESP(target)
+	if target == player then return end
+	if IsNoESPPlayer(target) then return end
+	if ESPObjects[target] then return end
+	if not target.Character then return end
+
+	local character = target.Character
+	local head = character:FindFirstChild("Head")
+
+	if not head then
+		return
+	end
+
+	local highlight = Instance.new("Highlight")
+	highlight.Name = "VortexESP"
+	highlight.Adornee = character
+	highlight.FillColor = ESPColor
+	highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	highlight.FillTransparency = 0.65
+	highlight.OutlineTransparency = 0
+	highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+	highlight.Parent = character
+
+	local billboard = Instance.new("BillboardGui")
+	billboard.Name = "VortexESPName"
+	billboard.Adornee = head
+	billboard.Size = UDim2.fromOffset(160, 40)
+	billboard.StudsOffset = Vector3.new(0, 2.5, 0)
+	billboard.AlwaysOnTop = true
+	billboard.Parent = head
+
+	local label = Instance.new("TextLabel")
+	label.Name = "NameLabel"
+	label.Size = UDim2.fromScale(1, 1)
+	label.BackgroundTransparency = 1
+	label.TextColor3 = ESPColor
+	label.TextStrokeTransparency = 0.35
+	label.TextScaled = true
+	label.Font = Enum.Font.GothamBold
+	label.Text = target.Name
+	label.Parent = billboard
+
+	ESPObjects[target] = {
+		Highlight = highlight,
+		Billboard = billboard,
+		Label = label,
+	}
+end
+
+local function UpdateESP()
+	for _, target in pairs(Players:GetPlayers()) do
+		if target ~= player and target.Character and not IsNoESPPlayer(target) then
+			local humanoid = target.Character:FindFirstChild("Humanoid")
+			local head = target.Character:FindFirstChild("Head")
+
+			if humanoid and humanoid.Health > 0 and head then
+				CreateESP(target)
+
+				local data = ESPObjects[target]
+				if data and data.Label then
+					local myCharacter = player.Character
+					local myRoot = myCharacter and myCharacter:FindFirstChild("HumanoidRootPart")
+					local targetRoot = target.Character:FindFirstChild("HumanoidRootPart")
+
+					if myRoot and targetRoot then
+						local distance = math.floor((myRoot.Position - targetRoot.Position).Magnitude)
+						data.Label.Text = target.Name .. " [" .. distance .. "m]"
+					else
+						data.Label.Text = target.Name
+					end
+				end
+			else
+				RemoveESP(target)
+			end
+		else
+			RemoveESP(target)
+		end
+	end
+
+	for target in pairs(ESPObjects) do
+		if not target.Parent or not target.Character or IsNoESPPlayer(target) then
+			RemoveESP(target)
+		end
+	end
+end
+
+local function ClearESP()
+	for target in pairs(ESPObjects) do
+		RemoveESP(target)
+	end
+end
+
+RunService.RenderStepped:Connect(function()
+	if ESP then
+		UpdateESP()
+	else
+		ClearESP()
+	end
+end)
+
+Players.PlayerRemoving:Connect(function(target)
+	RemoveESP(target)
+end)
+
+Players.PlayerAdded:Connect(function(target)
+	target.CharacterAdded:Connect(function()
+		task.wait(0.3)
+
+		if ESP then
+			CreateESP(target)
+		end
+	end)
+end)
+
+for _, target in pairs(Players:GetPlayers()) do
+	if target ~= player then
+		target.CharacterAdded:Connect(function()
+			task.wait(0.3)
+
+			if ESP then
+				CreateESP(target)
+			end
+		end)
+	end
+end
+
+--[[고스트 함수]]
+
+local GhostFloor = nil
+local GhostOriginalCanCollide = {}
+local GhostDescendantConnection = nil
+
+local function IsPlayerCharacterPart(part)
+	for _, targetPlayer in pairs(Players:GetPlayers()) do
+		if targetPlayer.Character and part:IsDescendantOf(targetPlayer.Character) then
+			return true
+		end
+	end
+
+	return false
+end
+
+local function SetGhostPart(part)
+	if not part:IsA("BasePart") then
+		return
+	end
+
+	if part == GhostFloor then
+		return
+	end
+
+	if IsPlayerCharacterPart(part) then
+		return
+	end
+
+	if GhostOriginalCanCollide[part] == nil then
+		GhostOriginalCanCollide[part] = part.CanCollide
+	end
+
+	part.CanCollide = false
+end
+
+local function StartGhost()
+	local character = player.Character
+	if not character then return end
+
+	local root = character:FindFirstChild("HumanoidRootPart")
+	if not root then return end
+
+	if GhostFloor then
+		GhostFloor:Destroy()
+		GhostFloor = nil
+	end
+
+	GhostFloor = Instance.new("Part")
+	GhostFloor.Name = "VortexGhostFloor"
+	GhostFloor.Anchored = true
+	GhostFloor.CanCollide = true
+	GhostFloor.CanTouch = false
+	GhostFloor.CanQuery = false
+	GhostFloor.Transparency = 1
+	GhostFloor.Size = Vector3.new(10000, 1, 10000)
+	GhostFloor.Position = Vector3.new(root.Position.X, root.Position.Y - 3, root.Position.Z)
+	GhostFloor.Parent = workspace
+
+	for _, object in pairs(workspace:GetDescendants()) do
+		SetGhostPart(object)
+	end
+
+	if GhostDescendantConnection then
+		GhostDescendantConnection:Disconnect()
+		GhostDescendantConnection = nil
+	end
+
+	GhostDescendantConnection = workspace.DescendantAdded:Connect(function(object)
+		if Ghost then
+			task.wait()
+			SetGhostPart(object)
+		end
+	end)
+end
+
+local function StopGhost()
+	if GhostDescendantConnection then
+		GhostDescendantConnection:Disconnect()
+		GhostDescendantConnection = nil
+	end
+
+	for part, originalValue in pairs(GhostOriginalCanCollide) do
+		if part and part.Parent then
+			part.CanCollide = originalValue
+		end
+	end
+
+	table.clear(GhostOriginalCanCollide)
+
+	if GhostFloor then
+		GhostFloor:Destroy()
+		GhostFloor = nil
+	end
+end
+
+--[[스피드 함수]]
+
+local Speed = false
+local WalkSpeed = 80
+local DefaultWalkSpeed = 16
+
+local function StartSpeed()
+	local character = player.Character
+	local humanoid = character and character:FindFirstChild("Humanoid")
+
+	if not humanoid then
+		return
+	end
+
+	DefaultWalkSpeed = humanoid.WalkSpeed
+	humanoid.WalkSpeed = WalkSpeed
+end
+
+local function StopSpeed()
+	local character = player.Character
+	local humanoid = character and character:FindFirstChild("Humanoid")
+
+	if not humanoid then
+		return
+	end
+
+	humanoid.WalkSpeed = DefaultWalkSpeed
+end
+
+local function SetSpeed(value)
+	WalkSpeed = value
+
+	if Speed then
+		local character = player.Character
+		local humanoid = character and character:FindFirstChild("Humanoid")
+
+		if humanoid then
+			humanoid.WalkSpeed = WalkSpeed
+		end
+	end
+end
+
+local function ToggleSpeed()
+	Speed = not Speed
+
+	if Speed then
+		StartSpeed()
+	else
+		StopSpeed()
+	end
+end
+
+RunService.RenderStepped:Connect(function()
+	if not Speed then
+		return
+	end
+
+	local character = player.Character
+	local humanoid = character and character:FindFirstChild("Humanoid")
+
+	if humanoid and humanoid.WalkSpeed ~= WalkSpeed then
+		humanoid.WalkSpeed = WalkSpeed
+	end
+end)
+
+player.CharacterAdded:Connect(function(character)
+	local humanoid = character:WaitForChild("Humanoid")
+
+	task.wait(0.2)
+
+	if Speed then
+		humanoid.WalkSpeed = WalkSpeed
+	else
+		DefaultWalkSpeed = humanoid.WalkSpeed
+	end
+end)
+
 --[[메인 프레임 버튼 트리거]]
 
 
-local function ToggleSwitch(Button, IsEnable)
-	local X_Scale = nil
+local function ToggleSwitch(Switch, IsEnable)
+	local X_Scale
 	local Info = TweenInfo.new(0.3, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-	local Color = nil
+	local Color
 
 	if IsEnable then X_Scale = 0.2 Color = Color3.fromRGB(120, 120, 120) else X_Scale = 0.8 Color = Color3.fromRGB(70, 120, 55) end
 
 	local Goal = {Position = UDim2.new(X_Scale, 0, 0.5, 0)}
 	local Goal2 = {BackgroundColor3 = Color}
-	local Tween = tweenService:Create(Button, Info, Goal)
-	local Tween2 = tweenService:Create(Button.Parent, Info, Goal2)	
+	local Tween = tweenService:Create(Switch, Info, Goal)
+	local Tween2 = tweenService:Create(Switch.Parent, Info, Goal2)	
 	Tween:Play()
 	Tween2:Play()
 end
 
 GhostButton.MouseButton1Click:Connect(function()
-	ToggleSwitch(GhostButton, Ghost)
+	ToggleSwitch(GhostSwitch, Ghost)
 	Ghost = not Ghost
+
+	if Ghost then
+		StartGhost()
+	else
+		StopGhost()
+	end
 end)
 
 ESPButton.MouseButton1Click:Connect(function()
-	ToggleSwitch(ESPButton, ESP)
+	ToggleSwitch(ESPSwitch, ESP)
 	ESP = not ESP
 end)
 
 FlyButton.MouseButton1Click:Connect(function()
-	ToggleSwitch(FlyButton, Fly)
+	ToggleSwitch(FlySwitch, Fly)
 	if Fly then
 		StopFly()
 	else
@@ -1372,61 +1646,73 @@ FlyButton.MouseButton1Click:Connect(function()
 end)	
 
 SpeedButton.MouseButton1Click:Connect(function()
-	ToggleSwitch(SpeedButton, Speed)
+	ToggleSwitch(SpeedSwitch, Speed)
 	Speed = not Speed
 end)
 
 AimbotButton.MouseButton1Click:Connect(function()
-	ToggleSwitch(AimbotButton, Aimbot)
+	ToggleSwitch(AimbotSwitch, Aimbot)
 	Aimbot = not Aimbot
 end)
+
+
 
 
 --[[단축키 트리거]]
 
 local FlyKey = Enum.KeyCode.X
 local SpeedKey = Enum.KeyCode.Z
-local AimbotKey = Enum.KeyCode.C
-local ESPKey = Enum.KeyCode.J
+local AimbotKey = Enum.KeyCode.K
+local GhostKey = Enum.KeyCode.P
 
 UserInputService.InputBegan:Connect(function(input, gameProcessed)
 	if gameProcessed then return end
 
 	if input.KeyCode == FlyKey then
-		if flying then
+		ToggleSwitch(FlySwitch, Fly)
+		if Fly then
 			StopFly()
 		else
 			StartFly()
 		end
-		ToggleSwitch(FlyButton, Fly)
+
 		Fly = not Fly
 	end
 
 	if input.KeyCode == AimbotKey then		
-		ToggleSwitch(AimbotButton, Aimbot)	
+		ToggleSwitch(AimbotSwitch, Aimbot)
 		Aimbot = not Aimbot
 	end
-	
-	if input.KeyCode == ESPKey then
-		ToggleSwitch(ESPButton, ESP)
-		ESP = not ESP
+
+	if input.KeyCode == GhostKey then
+		ToggleSwitch(GhostSwitch, Ghost)
+		Ghost = not Ghost
+
+		if Ghost then
+			StartGhost()
+		else
+			StopGhost()
+		end
 	end
 end)
 
 --[[스피드 설정]]
 
 local SpeedSetting_Folder = MainFrame:WaitForChild("SpeedSetting")
-local Fly = SpeedSetting_Folder:WaitForChild("Fly")
-local Walk = SpeedSetting_Folder:WaitForChild("Walk")
+local Fly_Frame = SpeedSetting_Folder:WaitForChild("Fly")
+local Walk_Frame = SpeedSetting_Folder:WaitForChild("Walk")
 local mouse = player:GetMouse()
 
 --[[플라이 스피드]]
 local FlyHolding = false
 
-Fly.TextButton.MouseButton1Down:Connect(function()
+Fly_Frame.TextButton.MouseButton1Down:Connect(function()
 	FlyHolding = true
 end)	
-Fly.TextButton.MouseButton1Up:Connect(function()
+Fly_Frame.TextButton.MouseButton1Up:Connect(function()
+	FlyHolding = false
+end)
+Fly_Frame.TextButton.MouseLeave:Connect(function()
 	FlyHolding = false
 end)
 
@@ -1434,14 +1720,45 @@ game:GetService("RunService").RenderStepped:Connect(function()
 	if FlyHolding then
 		local MouseX = mouse.X
 
-		local FlyBarStart = Fly.AbsolutePosition.X
-		local FlyBarSize = Fly.AbsoluteSize.X
+		local FlyBarStart = Fly_Frame.AbsolutePosition.X
+		local FlyBarSize = Fly_Frame.AbsoluteSize.X
 
 		local percent = (MouseX - FlyBarStart) / FlyBarSize
 		percent = math.clamp(percent, 0, 1)
 
-		Fly.TextButton.Position = UDim2.new(percent, 0, Fly.TextButton.Position.Y.Scale, 0)
-		FlySpeed = math.round(percent * 500)
-		Fly.SpeedShow.Text = FlySpeed
+		Fly_Frame.TextButton.Position = UDim2.new(percent, 0, Fly_Frame.TextButton.Position.Y.Scale, 0)
+		FlySpeed = math.round(percent * 500 + 50)
+		Fly_Frame.SpeedShow.Text = FlySpeed
 	end
 end)
+
+--[[워크 스피드]]
+
+local WalkHolding = false
+
+Walk_Frame.TextButton.MouseButton1Down:Connect(function()
+	WalkHolding = true
+end)	
+Walk_Frame.TextButton.MouseButton1Up:Connect(function()
+	WalkHolding = false
+end)
+Walk_Frame.TextButton.MouseLeave:Connect(function()
+	WalkHolding = false
+end)
+
+
+game:GetService("RunService").RenderStepped:Connect(function()
+	if WalkHolding then
+		local MouseX = mouse.X
+
+		local WalkBarStart = Walk_Frame.AbsolutePosition.X
+		local WalkBarSize = Walk_Frame.AbsoluteSize.X
+
+		local percent = (MouseX - WalkBarStart) / WalkBarSize
+		percent = math.clamp(percent, 0, 1)
+
+		Walk_Frame.TextButton.Position = UDim2.new(percent, 0, Walk_Frame.TextButton.Position.Y.Scale, 0)
+		WalkSpeed = math.round(percent * 500 + 16)
+		Walk_Frame.SpeedShow.Text = WalkSpeed
+	end
+end) 
